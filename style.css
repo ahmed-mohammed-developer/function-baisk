@@ -1,0 +1,67 @@
+*{
+   margin: 0;                 /* إزالة الهوامش الافتراضية لجميع العناصر */
+    padding: 0;               /* إزالة الحشوات الافتراضية */
+    box-sizing: border-box;   /* يجعل قياسات العناصر تشمل الحدود والحواف لتسهيل التحكم في التصميم */
+}
+
+body{
+    font-family: 'Poppins', sans-serif; /* تحديد نوع الخط المستخدم في الصفحة */
+    background: #f5f6fa;                /* لون خلفية الصفحة */
+    display: flex;                      /* استخدام Flexbox لتوسيط المحتوى */
+    justify-content: center;            /* توسيط المحتوى أفقيًا */
+    align-items: center;                /* توسيط المحتوى عموديًا */
+    min-height: 100vh;                  /* جعل ارتفاع الصفحة يغطي كامل الشاشة */
+}
+
+.product-card {
+    background: #fff;                   /* خلفية البطاقة */
+    width: 300px;                       /* عرض البطاقة */
+    border-radius: 10px;                /* تدوير الحواف */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* ظل خفيف للبطاقة */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* حركة سلسة عند التمرير */
+    text-align: center;                 /* محاذاة النصوص في المنتصف */
+    padding: 20px;                      /* مسافة داخلية حول المحتوى */
+}
+
+.product-card:hover {
+    transform: translateY(-10px);       /* رفع البطاقة للأعلى عند تمرير الماوس */
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2); /* زيادة الظل لإبراز البطاقة */
+}
+
+.product-image {
+    width: 100%;                        /* جعل الصورة بعرض البطاقة بالكامل */
+    height: auto;                       /* الحفاظ على تناسب الصورة */
+    border-radius: 10px;                /* تدوير حواف الصورة */
+}
+
+.product-title {
+    font-size: 1.5rem;                  /* حجم خط عنوان المنتج */
+    margin: 15px 0 10px;                /* مسافات حول العنوان */
+    color: #333;                        /* لون النص */
+}
+
+.product-price {
+    font-size: 1rem;                    /* حجم خط السعر */
+    color: #666;                        /* لون السعر */
+    margin-bottom: 15px;                /* مسافة أسفل السعر */
+}
+
+.add-btn {
+    background: #3498db;                /* لون خلفية الزر */
+    color: #fff;                        /* لون النص داخل الزر */
+    border: none;                       /* إزالة الحدود الافتراضية */
+    padding: 10px 20px;                 /* حجم الزر الداخلي */
+    border-radius: 5px;                 /* تدوير حواف الزر */
+    cursor: pointer;                    /* تغيير شكل المؤشر عند المرور فوق الزر */
+    transition: background 0.3s ease;   /* حركة سلسة عند تغيير لون الخلفية */
+}
+
+.add-btn:hover {
+    background: #2980b9;                /* لون خلفية الزر عند تمرير الماوس */
+}
+
+.message {
+    margin-top: 15px;                   /* مسافة أعلى الرسالة */
+    font-size: 0.9rem;                  /* حجم خط الرسالة */
+    color: #27ae60;                     /* لون نص الرسالة (أخضر) */
+}

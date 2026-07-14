@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8"> 
+    <!-- تعريف ترميز اللغة حتى تظهر الحروف العربية بشكل صحيح -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- يجعل الصفحة متجاوبة مع جميع الشاشات (جوال – تابلت – كمبيوتر) -->
+
+    <title>بطاقة منتج</title>
+    <!-- عنوان الصفحة الذي يظهر في تبويب المتصفح -->
+
+    <link rel="stylesheet" href="style.css">
+    <!-- ربط ملف CSS الخارجي لتنسيق الصفحة -->
+</head>
+
+<body>
+    <!-- بداية محتوى الصفحة -->
+
+    <div class="product-card">
+        <!-- صندوق البطاقة الذي يحتوي على صورة المنتج ومعلوماته -->
+
+        <img src="img.png" alt="صورة المنتج" class="product-image">
+        <!-- صورة المنتج - src هو مسار الصورة - alt نص بديل يظهر إذا لم تُحمّل الصورة -->
+
+        <h2 class="product-title">ساعة يد ذكية</h2>
+        <!-- عنوان المنتج -->
+
+        <p class="product-price">99.99 ريال</p>
+        <!-- سعر المنتج -->
+
+        <!-- زر إضافة المنتج إلى السلة
+             لاحظ وجود id="addToCartBtn"
+             هذا الـ id هو الذي نستخدمه في JavaScript للوصول إلى هذا الزر -->
+        <button
+            id="addToCartBtn"
+            class="add-btn">
+            أضف إلى السلة
+        </button>
+
+        <!-- عنصر الرسالة الذي سيظهر بداخله نص عند الضغط على الزر
+             نستخدم id="message" للوصول إليه من خلال JavaScript -->
+        <p id="message" class="message"></p>
+    </div>
+
+    <!-- ربط ملف الجافاسكربت الخارجي
+         هذا الملف يحتوي على كود التفاعل عند الضغط على الزر -->
+    <script src="app.js"></script>
+
+</body>
+</html>
